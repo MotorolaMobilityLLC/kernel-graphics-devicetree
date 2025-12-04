@@ -17,11 +17,12 @@ ifeq ($(CONFIG_ARCH_CANOE), y)
 dtbo-y += gpu/canoe-gpu.dtbo \
 		gpu/canoe-v2-gpu.dtbo \
 		gpu/canoep-sg-gpu.dtbo \
-		gpu/canoep-sg-v2-gpu.dtbo
+		gpu/canoep-sg-v2-gpu.dtbo \
+		gpu/whale-gpu.dtbo
 endif
 
-ifeq ($(CONFIG_ARCH_X1P42100), y)
-dtbo-y += gpu/x1p42100-gpu.dtbo
+ifeq ($(CONFIG_ARCH_X1E80100), y)
+dtbo-y += gpu/x1e80100-gpu.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_KERA), y)
@@ -30,6 +31,16 @@ endif
 
 ifeq ($(CONFIG_ARCH_ALOR), y)
 dtbo-y += gpu/alor-gpu.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_ART), y)
+dtbo-y += gpu/art-gpu.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_PARROT), y)
+dtbo-y += gpu/parrot-gpu.dtbo \
+		gpu/parrot-sg-gpu.dtbo \
+		gpu/parrotp-sg-gpu.dtbo
 endif
 
 always-y    := $(dtb-y) $(dtbo-y)
