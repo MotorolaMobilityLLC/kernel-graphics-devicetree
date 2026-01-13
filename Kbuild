@@ -3,6 +3,11 @@ dtbo-y += gpu/pineapple-gpu.dtbo \
 		gpu/pineapple-v2-gpu.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_SERAPH), y)
+dtbo-y += gpu/seraph-gpu.dtbo \
+		gpu/seraph-no-gpu.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_SUN), y)
 dtbo-y += gpu/sun-gpu.dtbo \
 		gpu/sun-v2-gpu.dtbo
@@ -41,6 +46,21 @@ ifeq ($(CONFIG_ARCH_PARROT), y)
 dtbo-y += gpu/parrot-gpu.dtbo \
 		gpu/parrot-sg-gpu.dtbo \
 		gpu/parrotp-sg-gpu.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_BENGAL), y)
+dtbo-y += gpu/bengal-gpu.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_KHAJE), y)
+dtbo-y += gpu/khaje-gpu.dtbo \
+		gpu/khajep-gpu.dtbo \
+		gpu/khajeq-gpu.dtbo \
+		gpu/khajeg-gpu.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_YUPIK), y)
+dtbo-y += gpu/yupik-gpu.dtbo
 endif
 
 always-y    := $(dtb-y) $(dtbo-y)
