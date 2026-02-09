@@ -34,7 +34,7 @@
 			qcom,speed-bin = <0>;
 
 			/* Power levels */
-			qcom,initial-pwrlevel = <8>;
+			qcom,initial-pwrlevel = <12>;
 
 			/* Turbo L5 */
 			qcom,gpu-pwrlevel@0 {
@@ -213,7 +213,7 @@
 			qcom,speed-bin = <59>;
 
 			/* Power levels */
-			qcom,initial-pwrlevel = <8>;
+			qcom,initial-pwrlevel = <12>;
 
 			/* Turbo L5 */
 			qcom,gpu-pwrlevel@0 {
@@ -392,7 +392,7 @@
 			qcom,speed-bin = <7>;
 
 			/* Power levels */
-			qcom,initial-pwrlevel = <8>;
+			qcom,initial-pwrlevel = <10>;
 
 			/* Turbo L3 */
 			qcom,gpu-pwrlevel@0 {
@@ -672,7 +672,7 @@
 			qcom,speed-bin = <146>;
 
 			/* Power levels */
-			qcom,initial-pwrlevel = <8>;
+			qcom,initial-pwrlevel = <3>;
 
 			/* SVS_L1 */
 			qcom,gpu-pwrlevel@0 {
