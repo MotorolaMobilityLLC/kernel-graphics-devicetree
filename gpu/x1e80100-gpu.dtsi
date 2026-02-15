@@ -63,7 +63,10 @@
 	};
 };
 
+#define AC_VM_GPU_PROTECTED 75
+
 &soc {
+
 	kgsl_msm_iommu: qcom,kgsl-iommu@3da0000 {
 		compatible = "qcom,kgsl-smmu-v2";
 		reg = <0x0 0x3da0000 0x0 0x40000>;
@@ -84,7 +87,7 @@
 
 		gfx3d_secure: gfx3d_secure {
 			compatible = "qcom,smmu-kgsl-cb";
-			iommus = <&adreno_smmu 0x2 0x000>;
+			iommus = <&dpd_smmu AC_VM_GPU_PROTECTED 0x000>;
 			qcom,iommu-dma = "disabled";
 		};
 	};
