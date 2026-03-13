@@ -54,19 +54,35 @@
 		<0>,   /* Off */
 		<100>; /* On */
 
+	/* LPDDR6 */
+	qcom,bus-table-ddr9 =
+		<MHZ_TO_KBPS(0, 4)>,    /*           index=0  */
+		<MHZ_TO_KBPS(547, 4)>,  /*    LowSVS index=1  */
+		<MHZ_TO_KBPS(1353, 4)>, /*    LowSVS index=2  */
+		<MHZ_TO_KBPS(1555, 4)>, /*    LowSVS index=3  */
+		<MHZ_TO_KBPS(1708, 4)>, /*    LowSVS index=4  */
+		<MHZ_TO_KBPS(2092, 4)>, /*       SVS index=5  */
+		<MHZ_TO_KBPS(2736, 4)>, /*    SVS_L1 index=6  */
+		<MHZ_TO_KBPS(3187, 4)>, /*       NOM index=7  */
+		<MHZ_TO_KBPS(3686, 4)>, /*     Turbo index=8  */
+		<MHZ_TO_KBPS(4224, 4)>, /*     Turbo index=9  */
+		<MHZ_TO_KBPS(4761, 4)>, /*  Turbo_L1 index=10 */
+		<MHZ_TO_KBPS(5333, 4)>; /*  Turbo_L3 index=11 */
+
+	/* LPDDR5 */
 	qcom,bus-table-ddr =
 		<MHZ_TO_KBPS(0, 4)>,    /*           index=0  */
-		<MHZ_TO_KBPS(547, 4)>,  /* LowSVS_D1 index=1  */
-		<MHZ_TO_KBPS(1353, 4)>, /* LowSVS_D1 index=2  */
-		<MHZ_TO_KBPS(1555, 4)>, /* LowSVS_D1 index=3  */
-		<MHZ_TO_KBPS(1708, 4)>, /* LowSVS_D1 index=4  */
-		<MHZ_TO_KBPS(2092, 4)>, /*    LowSVS index=5  */
-		<MHZ_TO_KBPS(2736, 4)>, /*       SVS index=6  */
-		<MHZ_TO_KBPS(3187, 4)>, /*       SVS index=7  */
-		<MHZ_TO_KBPS(3686, 4)>, /*    SVS_L1 index=8  */
-		<MHZ_TO_KBPS(4224, 4)>, /*       NOM index=9  */
-		<MHZ_TO_KBPS(4780, 4)>, /*       NOM index=10 */
-		<MHZ_TO_KBPS(5333, 4)>; /*       NOM index=11 */
+		<MHZ_TO_KBPS(547, 4)>,  /*    LowSVS index=1  */
+		<MHZ_TO_KBPS(1353, 4)>, /*       SVS index=2  */
+		<MHZ_TO_KBPS(1555, 4)>, /*       SVS index=3  */
+		<MHZ_TO_KBPS(1708, 4)>, /*    SVS_L1 index=4  */
+		<MHZ_TO_KBPS(2092, 4)>, /*       Nom index=5  */
+		<MHZ_TO_KBPS(2736, 4)>, /*     Turbo index=6  */
+		<MHZ_TO_KBPS(3187, 4)>, /*  Turbo_L1 index=7  */
+		<MHZ_TO_KBPS(3686, 4)>, /*  Turbo_L3 index=8  */
+		<MHZ_TO_KBPS(4224, 4)>, /*  Turbo_L3 index=9  */
+		<MHZ_TO_KBPS(4780, 4)>, /*        NA index=10 */
+		<MHZ_TO_KBPS(5333, 4)>; /*        NA index=11 */
 
 	nvmem-cells = <&gpu_speed_bin>;
 	nvmem-cell-names = "speed_bin";
