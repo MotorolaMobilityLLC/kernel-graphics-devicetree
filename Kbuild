@@ -77,6 +77,10 @@ ifeq ($(CONFIG_ARCH_PIKACHU), y)
 dtbo-y += gpu/pikachu-gpu.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_MALABAR), y)
+dtbo-y += gpu/malabar-gpu.dtbo
+endif
+
 always-y    := $(dtb-y) $(dtbo-y)
 subdir-y    := $(dts-dirs)
 clean-files    := *.dtb *.dtbo
