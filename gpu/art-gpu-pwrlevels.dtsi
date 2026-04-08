@@ -41,6 +41,10 @@
 				qcom,bus-min = <11>;
 				qcom,bus-max = <11>;
 
+				qcom,bus-freq-ddr9 = <11>;
+				qcom,bus-min-ddr9 = <11>;
+				qcom,bus-max-ddr9 = <11>;
+
 				qcom,acd-level = <ACD_LEVEL_TURBO>;
 			};
 
@@ -51,8 +55,12 @@
 				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L1>;
 
 				qcom,bus-freq = <7>;
-				qcom,bus-min = <6>;
-				qcom,bus-max = <10>;
+				qcom,bus-min = <5>;
+				qcom,bus-max = <9>;
+
+				qcom,bus-freq-ddr9 = <10>;
+				qcom,bus-min-ddr9 = <7>;
+				qcom,bus-max-ddr9 = <10>;
 
 				qcom,acd-level = <ACD_LEVEL_NOM_L1>;
 			};
@@ -64,8 +72,12 @@
 				qcom,level = <RPMH_REGULATOR_LEVEL_NOM>;
 
 				qcom,bus-freq = <7>;
-				qcom,bus-min = <6>;
-				qcom,bus-max = <10>;
+				qcom,bus-min = <5>;
+				qcom,bus-max = <9>;
+
+				qcom,bus-freq-ddr9 = <7>;
+				qcom,bus-min-ddr9 = <6>;
+				qcom,bus-max-ddr9 = <10>;
 
 				qcom,acd-level = <ACD_LEVEL_NOM>;
 			};
@@ -76,9 +88,13 @@
 				qcom,gpu-freq = <759000000>;
 				qcom,level = <RPMH_REGULATOR_LEVEL_SVS_L2>;
 
-				qcom,bus-freq = <6>;
+				qcom,bus-freq = <7>;
 				qcom,bus-min = <5>;
-				qcom,bus-max = <10>;
+				qcom,bus-max = <7>;
+
+				qcom,bus-freq-ddr9 = <7>;
+				qcom,bus-min-ddr9 = <6>;
+				qcom,bus-max-ddr9 = <10>;
 
 				qcom,acd-level = <ACD_LEVEL_SVS_L2>;
 			};
@@ -89,9 +105,13 @@
 				qcom,gpu-freq = <693000000>;
 				qcom,level = <RPMH_REGULATOR_LEVEL_SVS_L1>;
 
-				qcom,bus-freq = <6>;
+				qcom,bus-freq = <7>;
 				qcom,bus-min = <5>;
 				qcom,bus-max = <7>;
+
+				qcom,bus-freq-ddr9 = <7>;
+				qcom,bus-min-ddr9 = <5>;
+				qcom,bus-max-ddr9 = <10>;
 
 				qcom,acd-level = <ACD_LEVEL_SVS_L1>;
 			};
@@ -103,8 +123,12 @@
 				qcom,level = <RPMH_REGULATOR_LEVEL_SVS>;
 
 				qcom,bus-freq = <5>;
-				qcom,bus-min = <4>;
-				qcom,bus-max = <7>;
+				qcom,bus-min = <3>;
+				qcom,bus-max = <5>;
+
+				qcom,bus-freq-ddr9 = <6>;
+				qcom,bus-min-ddr9 = <4>;
+				qcom,bus-max-ddr9 = <7>;
 
 				qcom,acd-level = <ACD_LEVEL_SVS>;
 			};
@@ -116,8 +140,12 @@
 				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS>;
 
 				qcom,bus-freq = <3>;
-				qcom,bus-min = <1>;
+				qcom,bus-min = <2>;
 				qcom,bus-max = <5>;
+
+				qcom,bus-freq-ddr9 = <3>;
+				qcom,bus-min-ddr9 = <2>;
+				qcom,bus-max-ddr9 = <5>;
 
 				qcom,acd-level = <ACD_LEVEL_LOW_SVS>;
 			};
@@ -128,9 +156,13 @@
 				qcom,gpu-freq = <325000000>;
 				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS_D1>;
 
-				qcom,bus-freq = <3>;
+				qcom,bus-freq = <2>;
 				qcom,bus-min = <1>;
-				qcom,bus-max = <4>;
+				qcom,bus-max = <3>;
+
+				qcom,bus-freq-ddr9 = <3>;
+				qcom,bus-min-ddr9 = <2>;
+				qcom,bus-max-ddr9 = <4>;
 
 				qcom,acd-level = <ACD_LEVEL_LOW_SVS_D1>;
 			};
@@ -143,7 +175,11 @@
 
 				qcom,bus-freq = <2>;
 				qcom,bus-min = <1>;
-				qcom,bus-max = <4>;
+				qcom,bus-max = <3>;
+
+				qcom,bus-freq-ddr9 = <3>;
+				qcom,bus-min-ddr9 = <1>;
+				qcom,bus-max-ddr9 = <4>;
 
 				qcom,acd-level = <ACD_LEVEL_LOW_SVS_D2>;
 			};
@@ -157,6 +193,10 @@
 				qcom,bus-freq = <1>;
 				qcom,bus-min = <1>;
 				qcom,bus-max = <1>;
+
+				qcom,bus-freq-ddr9 = <1>;
+				qcom,bus-min-ddr9 = <1>;
+				qcom,bus-max-ddr9 = <1>;
 
 				qcom,acd-level = <ACD_LEVEL_LOW_SVS_D3>;
 			};

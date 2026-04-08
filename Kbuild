@@ -73,6 +73,10 @@ dtbo-y += gpu/ravelin-gpu.dtbo \
 		gpu/ravelinp-sg-gpu.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_PIKACHU), y)
+dtbo-y += gpu/pikachu-gpu.dtbo
+endif
+
 always-y    := $(dtb-y) $(dtbo-y)
 subdir-y    := $(dts-dirs)
 clean-files    := *.dtb *.dtbo
