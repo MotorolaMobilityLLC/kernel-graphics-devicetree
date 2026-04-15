@@ -39,7 +39,9 @@ dtbo-y += gpu/alor-gpu.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_ART), y)
-dtbo-y += gpu/art-gpu.dtbo
+dtbo-y += gpu/art-gpu.dtbo \
+		gpu/art-v2-gpu.dtbo
+
 endif
 
 ifeq ($(CONFIG_ARCH_PARROT), y)
