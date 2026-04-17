@@ -4,15 +4,15 @@
  */
 
 /* ACD Control register values */
-#define ACD_LEVEL_TURBO          0x802f5ffd
-#define ACD_LEVEL_NOM_L1         0x88285ffd
-#define ACD_LEVEL_NOM            0x88295ffd
-#define ACD_LEVEL_SVS_L2         0xa8295ffd
-#define ACD_LEVEL_SVS_L1         0xa82a5ffd
-#define ACD_LEVEL_SVS            0xa82c5ffd
-#define ACD_LEVEL_LOW_SVS        0x882f5ffd
-#define ACD_LEVEL_LOW_SVS_D1     0xc02b5ffd
-#define ACD_LEVEL_LOW_SVS_D2     0xc8295ffd
+#define ACD_LEVEL_TURBO          0x882a5ffd
+#define ACD_LEVEL_NOM_L1         0x882a5ffd
+#define ACD_LEVEL_NOM            0x882a5ffd
+#define ACD_LEVEL_SVS_L2         0x882c5ffd
+#define ACD_LEVEL_SVS_L1         0x882c5ffd
+#define ACD_LEVEL_SVS            0x882d5ffd
+#define ACD_LEVEL_LOW_SVS        0xe02a5ffd
+#define ACD_LEVEL_LOW_SVS_D1     0xe82a5ffd
+#define ACD_LEVEL_LOW_SVS_D2     0x8a2a5ffd
 #define ACD_LEVEL_LOW_SVS_D3     0x8a2a5ffd
 
 &msm_gpu {
@@ -173,7 +173,7 @@
 				qcom,gpu-freq = <222000000>;
 				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS_D2>;
 
-				qcom,bus-freq = <2>;
+				qcom,bus-freq = <1>;
 				qcom,bus-min = <1>;
 				qcom,bus-max = <3>;
 
