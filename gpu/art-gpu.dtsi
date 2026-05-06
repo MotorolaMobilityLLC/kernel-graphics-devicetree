@@ -7,6 +7,12 @@
 
 /* External feature codes */
 #define FC_UNKNOWN 0x0
+#define FC_AA 0x1
+#define FC_AB 0x2
+#define FC_AC 0x3
+#define FC_AD 0x4
+#define FC_BC 0x1d
+#define FC_BD 0x1e
 
 /* Internal feature codes */
 
