@@ -4,7 +4,7 @@
  */
 
 &msm_gpu {
-	qcom,initial-pwrlevel = <9>;
+	qcom,initial-pwrlevel = <6>;
 
 	/* Power levels */
 	qcom,gpu-pwrlevels {
