@@ -195,6 +195,7 @@
 
 &funnel_gfx {
 	status = "ok";
+	compatible = "arm,primecell", "qcom,coresight-funnel-gfx";
 	in-ports {
 		#address-cells = <1>;
 		#size-cells = <0>;
