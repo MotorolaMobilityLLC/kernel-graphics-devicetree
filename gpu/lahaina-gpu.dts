@@ -21,6 +21,6 @@
 	model = "Qualcomm Technologies, Inc. Lahaina";
 	compatible = "qcom,lahaina", "qcom,lahainap", "qcom,lahaina-cdp",
 			"qcom,lahaina-mtp", "qcom,lahaina-qrd";
-	qcom,msm-id = <415 0x10000>, <415 0x20000>, <415 0x20001>, <439 0x10000>, <502 0x10000>;
+	qcom,msm-id = <415 0x10000>, <439 0x10000>, <502 0x10000>;
 	qcom,board-id = <0 0>, <1 0>, <8 0>;
 };
