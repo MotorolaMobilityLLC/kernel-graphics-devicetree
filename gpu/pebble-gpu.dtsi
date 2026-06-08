@@ -27,7 +27,7 @@
 	interrupts = <GIC_ESPI 364 IRQ_TYPE_LEVEL_HIGH>, <GIC_ESPI 144 IRQ_TYPE_LEVEL_HIGH>;
 	interrupt-names = "kgsl_3d0_irq", "cx_host_irq";
 
-	clocks = <&gcc GCC_GPU_GEMNOC_GFX_CLK>,
+	clocks = <&gpucc GPU_CC_GPU_SMMU_VOTE_CLK>,
 		<&gpucc GPU_CC_AHB_CLK>,
 		<&aoss_qmp QDSS_CLK>;
 	clock-names = "gcc_gpu_memnoc_gfx",
@@ -114,7 +114,7 @@
 
 		clocks = <&gpucc GPU_CC_CX_GMU_CLK>,
 			 <&gpucc GPU_CC_CXO_CLK>,
-			 <&gcc GCC_GPU_GEMNOC_GFX_CLK>,
+			 <&gpucc GPU_CC_GPU_SMMU_VOTE_CLK>,
 			 <&gpucc GPU_CC_AHB_CLK>,
 			 <&gpucc GPU_CC_MXG_AHB_CLK>,
 			 <&gpucc GPU_CC_HUB_CX_INT_CLK>;
