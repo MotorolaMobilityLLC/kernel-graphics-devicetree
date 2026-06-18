@@ -28,6 +28,7 @@ Required properties:
 			Must include "qcom,adreno-gpu-gen8-11-0" for Art target.
 			Must include "qcom,adreno-gpu-gen8-8-0" for Seraph target.
 			Must include "qcom,adreno-gpu-gen8-14-0" for Pebble target.
+			Must include "qcom,adreno-gpu-gen8-17-0" for Chora target.
 - reg:			Specifies the list of register regions for the device.
 - reg-names:		Resource names used for the register regions specified
 			in reg.
