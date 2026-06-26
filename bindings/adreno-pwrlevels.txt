@@ -58,6 +58,12 @@ Optional Properties:
 				the default value, and the setting where ACD
 				will never activate.
 
+- qcom,acd-avg-data:		Config data used for the ACD AVG power feature.
+				This property can be applied individually to
+				each power level or globally to the power level
+				bin. If applied globally, it will override any
+				individual settings.
+
 - qcom,cx-level:		Specifies the CX vote required for each GPU power
 				level.
 
@@ -70,6 +76,7 @@ qcom,gpu-pwrlevel@6 {
 	qcom,bus-min = <0>;
 	qcom,bus-max = <0>;
 	qcom,acd-level = <0xffffffff>;
+	qcom,acd-avg-data = <0xffffffff 0xffffffff 0xffffffff>;
 	qcom,cx-level = <RPMH_REGULATOR_LEVEL_LOW_SVS>;
 };
 
@@ -91,4 +98,5 @@ qcom,gpu-pwrlevel@6 {
 	qcom,bus-max-ddr7 = <9>;
 
 	qcom,acd-level = <0xffffffff>;
+	qcom,acd-avg-data = <0xffffffff 0xffffffff 0xffffffff>;
 };
