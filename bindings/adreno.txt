@@ -23,6 +23,7 @@ Required properties:
 			Must include "qcom,adreno-gpu-gen7-9-0" for Pineapple target.
 			Must include "qcom,adreno-gpu-gen7-9-1" for Pineapple V2 target.
 			Must include "qcom,adreno-gpu-gen7-17-0" for Kera target.
+			Must include "qcom,adreno-gpu-gen7-18-0" for Coast target.
 			Must include "qcom,adreno-gpu-gen8-6-0" for Tuna target.
 			Must include "qcom,adreno-gpu-gen8-9-0" for Alor target.
 			Must include "qcom,adreno-gpu-gen8-11-0" for Art target.

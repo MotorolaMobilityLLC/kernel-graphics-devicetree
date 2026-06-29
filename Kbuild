@@ -34,6 +34,10 @@ ifeq ($(CONFIG_ARCH_KERA), y)
 dtbo-y += gpu/kera-gpu.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_COAST), y)
+dtbo-y += gpu/coast-gpu.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_ALOR), y)
 dtbo-y += gpu/alor-gpu.dtbo
 endif
