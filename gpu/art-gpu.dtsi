@@ -7,6 +7,12 @@
 
 /* External feature codes */
 #define FC_UNKNOWN 0x0
+#define FC_AA 0x1
+#define FC_AB 0x2
+#define FC_AC 0x3
+#define FC_AD 0x4
+#define FC_BC 0x1d
+#define FC_BD 0x1e
 
 /* Internal feature codes */
 
@@ -21,9 +27,10 @@
 	reg = <0x0 0x3d00000 0x0 0x40000>, <0x0 0x3d50000 0x0 0x10000>,
 		<0x0 0x3d61000 0x0 0x3000>, <0x0 0x3d9e000 0x0 0x2000>,
 		<0x0 0x11100000 0x0 0x80000>, <0x0 0x0ef3d000 0x0 0x1000>,
-		<0x0 0x3d90000 0x0 0x10000>;
+		<0x0 0x3d90000 0x0 0x10000>, <0x0 0x10048000 0x0 0x8000>,
+		<0x0 0x11305000 0x0 0x1000>;
 	reg-names = "kgsl_3d0_reg_memory", "rscc", "cx_dbgc", "cx_misc",
-		"qdss_gfx", "spel_gfx", "gpucc";
+		"qdss_gfx", "spel_gfx", "gpucc", "qdss_etr", "qdss_tmc";
 
 	interrupts = <GIC_ESPI 364 IRQ_TYPE_LEVEL_HIGH>, <GIC_ESPI 144 IRQ_TYPE_LEVEL_HIGH>;
 	interrupt-names = "kgsl_3d0_irq", "cx_host_irq";
@@ -42,6 +49,8 @@
 	qcom,min-access-length = <32>;
 
 	qcom,ubwc-mode = <6>;
+
+	qcom,gpu-qdss-stm = <0x16000000 0x40000>; /* base addr, size */
 
 	qcom,tzone-names = "gpu-0-0", "gpu-0-1", "gpu-0-2",
 			"gpu-1-0", "gpu-1-1", "gpu-1-2",
@@ -157,5 +166,60 @@
 		synx-memory-region = <&global_sync_mem>;
 
 		qcom,qmp = <&aoss_qmp>;
+	};
+
+	coresight_cx_dgbc: qcom,gpu-coresight-cx {
+		compatible = "qcom,gpu-coresight-cx";
+
+		coresight-name = "coresight-gfx-cx";
+
+		out-ports {
+			port {
+				cx_dbgc_out_funnel_gfx: endpoint {
+					remote-endpoint =
+					  <&funnel_gfx_in_cx_dbgc>;
+				};
+			};
+		};
+	};
+
+	coresight_gx_dgbc: qcom,gpu-coresight-gx {
+		compatible = "qcom,gpu-coresight-gx";
+
+		coresight-name = "coresight-gfx";
+
+		out-ports {
+			port {
+				gx_dbgc_out_funnel_gfx: endpoint {
+					remote-endpoint =
+					  <&funnel_gfx_in_gx_dbgc>;
+				};
+			};
+		};
+	};
+};
+
+&funnel_gfx {
+	status = "ok";
+	compatible = "arm,primecell", "qcom,coresight-funnel-gfx";
+	in-ports {
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		port@0 {
+			reg = <0>;
+			funnel_gfx_in_gx_dbgc: endpoint {
+				remote-endpoint =
+					<&gx_dbgc_out_funnel_gfx>;
+			};
+		};
+
+		port@1 {
+			reg = <1>;
+			funnel_gfx_in_cx_dbgc: endpoint {
+				remote-endpoint =
+					<&cx_dbgc_out_funnel_gfx>;
+			};
+		};
 	};
 };
