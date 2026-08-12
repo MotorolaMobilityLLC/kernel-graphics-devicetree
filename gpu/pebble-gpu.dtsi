@@ -121,7 +121,8 @@
 		clock-names = "gmu_clk", "cxo_clk",
 			      "gpu_cc_hlos1_vote_gpu_smmu", "ahb_clk", "mx_ahb_clk", "hub_clk";
 
-		qcom,gmu-freq-table = <788000000 RPMH_REGULATOR_LEVEL_LOW_SVS>,
+		qcom,gmu-freq-table = <556000000 RPMH_REGULATOR_LEVEL_LOW_SVS_D3>,
+					<788000000 RPMH_REGULATOR_LEVEL_LOW_SVS>,
 					<825000000 RPMH_REGULATOR_LEVEL_SVS_L1>,
 					<880000000 RPMH_REGULATOR_LEVEL_TURBO>,
 					<917000000 RPMH_REGULATOR_LEVEL_TURBO_L1>;
