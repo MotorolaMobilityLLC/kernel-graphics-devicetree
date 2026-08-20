@@ -6,30 +6,30 @@
 /* ACD Control register values */
 #define ACD_LEVEL_TURBO_L5       0x802f5ffd
 #define ACD_LEVEL_TURBO_L3_2     0x802f5ffd
-#define ACD_LEVEL_TURBO_L3_1     0x88285ffd
+#define ACD_LEVEL_TURBO_L3_1     0xa02f5ffd
 #define ACD_LEVEL_TURBO_L3_0     0x88285ffd
 #define ACD_LEVEL_TURBO_L3       0xa8295ffd
-#define ACD_LEVEL_TURBO_L1_1     0xa82a5ffd
+#define ACD_LEVEL_TURBO_L1_1     0x882a5ffd
 #define ACD_LEVEL_TURBO_L1_0     0x882b5ffd
 #define ACD_LEVEL_TURBO_L1       0xa82b5ffd
 #define ACD_LEVEL_TURBO          0xa82b5ffd
-#define ACD_LEVEL_NOM_L1         0xa82c5ffd
+#define ACD_LEVEL_NOM_L1         0xa82b5ffd
 #define ACD_LEVEL_NOM            0xa82c5ffd
 #define ACD_LEVEL_SVS_L2_0       0xa82c5ffd
-#define ACD_LEVEL_SVS_L2         0x882d5ffd
-#define ACD_LEVEL_SVS_L1         0xa82f5ffd
-#define ACD_LEVEL_SVS_L0         0xe0285ffd
+#define ACD_LEVEL_SVS_L2         0xa82c5ffd
+#define ACD_LEVEL_SVS_L1         0x882d5ffd
+#define ACD_LEVEL_SVS_L0         0xa82f5ffd
 #define ACD_LEVEL_SVS            0xe0285ffd
-#define ACD_LEVEL_LOW_SVS_L2     0xc02c5ffd
+#define ACD_LEVEL_LOW_SVS_L2     0xe0285ffd
 #define ACD_LEVEL_LOW_SVS_L1     0xc02c5ffd
-#define ACD_LEVEL_LOW_SVS_L0     0xe02d5ffd
+#define ACD_LEVEL_LOW_SVS_L0     0xc02c5ffd
 #define ACD_LEVEL_LOW_SVS        0xe02d5ffd
 #define ACD_LEVEL_LOW_SVS_D0     0xe02d5ffd
-#define ACD_LEVEL_LOW_SVS_D0_0   0xe82a5ffd
+#define ACD_LEVEL_LOW_SVS_D0_0   0xe02d5ffd
 #define ACD_LEVEL_LOW_SVS_D1     0xe82a5ffd
 #define ACD_LEVEL_LOW_SVS_D1_1   0xe82a5ffd
 #define ACD_LEVEL_LOW_SVS_D2     0xaa2a5ffd
-#define ACD_LEVEL_LOW_SVS_D2_1   0x8a2f5ffd
+#define ACD_LEVEL_LOW_SVS_D2_1   0xc22c5ffd
 #define ACD_LEVEL_LOW_SVS_D3     0xe22d5ffd
 
 &msm_gpu {
